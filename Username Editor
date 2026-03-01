@@ -1,0 +1,8 @@
+MsgBox "Press OK to edit your username without an account. open it with notepad and then, edit the name before the commas and numbers.", vbInformation, "Edit Username"
+
+Set objShell = CreateObject("WScript.Shell")
+
+
+filePath = "%APPDATA%\..\LocalLow\Innersloth\Among Us\playerprefs"
+
+objShell.Run """" & filePath & """"
